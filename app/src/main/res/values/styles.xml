@@ -1,0 +1,102 @@
+<resources>
+    <style name="LadTheme" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+    <style name="LadBerryTheme" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+
+    <attr name="ladAccentColor" format="color" />
+
+    <style name="LadGlassTheme" parent="LadBerryTheme">
+        <item name="ladAccentColor">#98F4DE</item>
+        <item name="colorPrimary">?attr/ladAccentColor</item>
+        <item name="colorOnPrimary">#082B32</item>
+        <item name="colorSecondary">?attr/ladAccentColor</item>
+        <item name="colorTertiary">?attr/ladAccentColor</item>
+        <item name="colorSurface">@color/lad_glass_paper</item>
+        <item name="colorSurfaceContainerLow">#193847</item>
+        <item name="colorSurfaceContainer">#183746</item>
+        <item name="colorSurfaceContainerHigh">#1B3949</item>
+        <item name="colorSurfaceContainerHighest">#2A4755</item>
+        <item name="colorSurfaceVariant">#2A4755</item>
+        <item name="colorOnSurface">@color/lad_glass_ink</item>
+        <item name="colorOnSurfaceVariant">@color/lad_glass_muted</item>
+        <item name="colorOutline">#7896A4</item>
+        <item name="colorControlActivated">?attr/ladAccentColor</item>
+        <item name="colorControlNormal">@color/lad_glass_muted</item>
+        <item name="colorAccent">?attr/ladAccentColor</item>
+        <item name="materialAlertDialogTheme">@style/LadGlassAlertOverlay</item>
+        <item name="android:colorAccent">?attr/ladAccentColor</item>
+        <item name="android:colorControlActivated">?attr/ladAccentColor</item>
+        <item name="android:colorControlNormal">@color/lad_glass_muted</item>
+        <item name="android:colorBackground">@color/lad_glass_paper</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:alertDialogTheme">@style/LadGlassNativeDialog</item>
+        <item name="android:datePickerDialogTheme">@style/LadGlassNativeDialog</item>
+        <item name="android:timePickerDialogTheme">@style/LadGlassNativeDialog</item>
+    </style>
+
+    <style name="LadGlassTheme.Teal"><item name="ladAccentColor">#64DBCB</item></style>
+    <style name="LadGlassTheme.Blue"><item name="ladAccentColor">#ACC8FF</item></style>
+    <style name="LadGlassTheme.Violet"><item name="ladAccentColor">#D2BBFF</item></style>
+    <style name="LadGlassTheme.Terracotta"><item name="ladAccentColor">#FFB4A2</item></style>
+
+    <style name="LadGlassAlertOverlay" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="alertDialogStyle">@style/LadGlassAlert</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <style name="LadGlassAlert" parent="MaterialAlertDialog.Material3">
+        <item name="backgroundTint">#1B3949</item>
+        <item name="singleChoiceItemLayout">@layout/lad_glass_single_choice</item>
+        <item name="multiChoiceItemLayout">@layout/lad_glass_multi_choice</item>
+    </style>
+
+    <style name="LadGlassChoiceRow" parent="Widget.Material3.CheckedTextView">
+        <item name="android:minHeight">48dp</item>
+        <item name="android:gravity">center_vertical|start</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">8dp</item>
+        <item name="android:checkMarkTint">@color/lad_glass_choice_mark</item>
+    </style>
+
+    <style name="LadGlassNativeDialog" parent="android:style/Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/lad_glass_dialog</item>
+        <item name="android:colorBackground">@color/lad_glass_paper</item>
+        <item name="android:colorAccent">?attr/ladAccentColor</item>
+        <item name="android:colorControlActivated">?attr/ladAccentColor</item>
+        <item name="android:colorControlNormal">@color/lad_glass_muted</item>
+        <item name="android:textColorPrimary">@color/lad_glass_ink</item>
+        <item name="android:textColorSecondary">@color/lad_glass_muted</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:datePickerStyle">@style/LadGlassDatePicker</item>
+        <item name="android:timePickerStyle">@style/LadGlassTimePicker</item>
+    </style>
+
+    <style name="LadGlassDatePicker" parent="android:style/Widget.Material.DatePicker">
+        <item name="android:headerBackground">@android:color/transparent</item>
+    </style>
+
+    <style name="LadGlassTimePicker" parent="android:style/Widget.Material.TimePicker">
+        <item name="android:headerBackground">@android:color/transparent</item>
+        <item name="android:numbersBackgroundColor">#244655</item>
+    </style>
+
+    <color name="lad_glass_paper">#0C2432</color>
+    <color name="lad_glass_ink">#F7FCFF</color>
+    <color name="lad_glass_muted">#C5D9E2</color>
+</resources>
